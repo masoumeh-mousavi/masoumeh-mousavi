@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Masoumeh Mousavi 👋
 
-<!--
-**masoumeh-mousavi/masoumeh-mousavi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Front-End Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate passionate about Front-End Development. I enjoy creating clean, responsive, and user-friendly web interfaces.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm continuously learning, exploring new technologies, and improving my skills through hands-on practice and building web projects.
+
+### 🛠️ Technologies & Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+
+### 📫 Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/masoumeh-mousavi-062319277)
