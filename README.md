@@ -16,3 +16,4 @@ I'm continuously learning, exploring new technologies, and improving my skills t
 ### 📫 Connect with Me
 
 - [LinkedIn](https://www.linkedin.com/in/masoumeh-mousavi-062319277)
+- masimsv1382@gmail.com
